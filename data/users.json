@@ -1,0 +1,14 @@
+[
+    {
+        "nama": "rengga",
+        "email": "rengga@gmail.com",
+        "password": "$2y$12$CqFmKTrXrO5lwE0fF4K9oe9YSErryGH8JgTOM72ec5GdrIMDFrnki",
+        "role": "admin"
+    },
+    {
+        "nama": "adhiva",
+        "email": "adhiva@gmail.com",
+        "password": "$2y$12$WV1WTcWZhnETcWyJ7Q61cejxALpaEbbAdwdcvwGHt42tIt9GLD.IC",
+        "role": "pelanggan"
+    }
+]
